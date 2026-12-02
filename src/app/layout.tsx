@@ -22,7 +22,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body
-        className={`${inter.className} font-jakarta ${plusJakartaSans.className}`}
+        className={`font-jakarta ${plusJakartaSans.className}`}
         suppressHydrationWarning
       >
         {/* Initial page loader — rendered by server, visible before any JS loads */}

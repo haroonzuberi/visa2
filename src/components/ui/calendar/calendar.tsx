@@ -151,9 +151,9 @@ export default function CalendarPicker() {
             <Calendar
               mode="single"
               classNames={{
-                day: "custom-day",
-                day_selected: "selected-date",
-                head: "custom-head",
+                day_button: "custom-day",
+                selected: "selected-date",
+                weekdays: "flex custom-head",
               }}
               selected={selectedDate}
               onSelect={(date) => {
